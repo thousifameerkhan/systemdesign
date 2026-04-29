@@ -1,1 +1,1 @@
-deacticate
+deactivate
